@@ -41,6 +41,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none}
 .brand-text .brand-name{display:block;font-size:18px;font-weight:800;letter-spacing:.5px;color:var(--navy)}
 .brand-text p{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
 .nav-links{display:flex;gap:32px;align-items:center}
+@media (max-width:1280px){.nav-links{gap:20px}}
 .nav-links a{font-weight:500;color:var(--navy);transition:color .2s;position:relative}
 .nav-links a:hover,.nav-links a.active{color:var(--blue)}
 .nav-links a::after{content:'';position:absolute;bottom:-6px;left:0;width:0;height:2px;background:var(--blue);transition:width .3s}
@@ -231,3 +232,66 @@ footer{background:var(--navy-dark);color:#a8b5d6;padding:70px 0 30px;margin-top:
   .hero h1{font-size:32px}
   .btn-primary,.btn-outline{padding:6px 18px;font-size:14px;margin-right:9px}
 }
+
+/* ===== Infographics (guide pages) ===== */
+.ig{background:var(--bg-soft);border:1px solid var(--border);border-radius:20px;padding:28px;margin:28px 0 32px;color:var(--navy)}
+.ig-eyebrow{font-size:12px;font-weight:800;letter-spacing:1.6px;color:var(--blue);text-transform:uppercase;margin-bottom:6px}
+.ig h3.ig-h{margin:0 0 18px;font-size:22px;font-weight:800;color:var(--navy)}
+.ig-note{margin:16px 0 0!important;font-size:14px;color:var(--muted)}
+.ig-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-bottom:20px}
+.ig-stat{background:var(--white);border-radius:14px;padding:16px;text-align:center;border:1px solid var(--border)}
+.ig-stat b{display:block;font-size:30px;line-height:1.1;font-weight:800;color:var(--navy)}
+.ig-stat span{font-size:13px;color:var(--muted)}
+.ig-bar{display:flex;border-radius:12px;overflow:hidden;min-height:64px;font-size:13px;font-weight:700;color:#fff}
+.ig-bar>div{display:flex;flex-direction:column;justify-content:center;padding:10px 14px;line-height:1.3}
+.ig-bar small{font-weight:500;opacity:.9}
+.ig-c1{background:var(--navy)}.ig-c2{background:var(--blue)}.ig-c3{background:var(--blue-light)}
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.ig-card{background:var(--white);border:1px solid var(--border);border-radius:16px;padding:18px;position:relative}
+.ig-num{position:absolute;top:14px;right:14px;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:13px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ig-ico{font-size:28px;line-height:1;margin-bottom:10px}
+.ig-card h4{font-size:16px;font-weight:800;color:var(--navy);margin:0 0 10px}
+.ig-ok,.ig-bad{font-size:13px;line-height:1.45;margin:6px 0 0;padding-left:22px;position:relative;color:var(--muted)}
+.ig-ok::before{content:'✓';position:absolute;left:0;color:#14935a;font-weight:800}
+.ig-bad::before{content:'✕';position:absolute;left:0;color:#d23c3c;font-weight:800}
+.ig-tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1px;padding:4px 10px;border-radius:999px;margin-bottom:10px;text-transform:uppercase}
+.ig-tag.g{background:#dcf5e8;color:#0f7a4a}.ig-tag.b{background:#dfe7ff;color:var(--blue)}.ig-tag.o{background:#fff1d9;color:#9a5b00}
+.ig-vs{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:8px;font-size:14px}
+.ig-vs>div{background:var(--white);border-radius:10px;padding:12px 14px;border:1px solid var(--border)}
+.ig-vs .h{background:var(--navy);color:#fff;font-weight:800;text-align:center;border:0}
+.ig-vs .h.cet{background:var(--blue)}
+.ig-vs .l{background:transparent;border:0;font-weight:700;color:var(--muted);display:flex;align-items:center}
+.ig-vs b{color:var(--navy)}
+.ig-meter{display:flex;gap:4px;margin:6px 0 12px}
+.ig-meter i{flex:1;height:10px;border-radius:5px;background:var(--border)}
+.ig-meter i.on{background:var(--blue)}
+.ig-meter.n i.on{background:var(--navy)}
+.ig-flow{display:flex;flex-direction:column;gap:12px}
+.ig-route{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.ig-pill{background:var(--white);border:1px solid var(--border);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700;color:var(--navy)}
+.ig-pill.x{background:var(--navy);color:#fff;border-color:var(--navy)}
+.ig-pill.y{background:var(--blue);color:#fff;border-color:var(--blue)}
+.ig-arr{color:var(--blue);font-weight:800;font-size:18px}
+.ig-tl{list-style:none;margin:0!important;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;counter-reset:s}
+@media (max-width:768px){.ig-tl{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.ig-tl{grid-template-columns:1fr}}
+.ig-tl li{background:var(--white);border:1px solid var(--border);border-top:4px solid var(--blue);border-radius:12px;padding:14px;margin:0!important;font-size:13px;color:var(--muted);line-height:1.45}
+.ig-tl li.key{border-top-color:var(--navy);background:#f2f5ff}
+.ig-tl b{display:block;color:var(--navy);font-size:14px;margin-bottom:2px}
+.ig-tl em{display:block;font-style:normal;font-size:11px;font-weight:800;letter-spacing:1px;color:var(--blue);text-transform:uppercase;margin-bottom:6px}
+.ig-checks{list-style:none;margin:0 0 20px!important;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.ig-checks li{background:var(--bg-soft);border-radius:12px;padding:12px 14px 12px 42px;position:relative;margin:0!important}
+.ig-checks li::before{content:'✓';position:absolute;left:14px;top:11px;width:20px;height:20px;border-radius:50%;background:#14935a;color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.ig-checks.x li::before{content:'✕';background:#d23c3c}
+details.ig-more{margin:-16px 0 28px}
+details.ig-more summary{cursor:pointer;font-weight:700;color:var(--blue);font-size:14px}
+@media (max-width:600px){
+  .ig{padding:18px;border-radius:16px}
+  .ig-stat b{font-size:24px}
+  .ig-bar{font-size:12px}.ig-bar>div{padding:8px 10px}
+  .ig-vs{font-size:13px;grid-template-columns:.9fr 1fr 1fr}
+  .ig-vs>div{padding:10px}
+}
+
+/* keep form toast fully hidden until shown */
+.toast{transition:transform .4s,opacity .4s,visibility .4s}.toast:not(.show){opacity:0;visibility:hidden;transform:translateX(-50%) translateY(calc(100% + 40px))}
